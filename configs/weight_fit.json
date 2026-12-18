@@ -1,0 +1,39 @@
+{
+  "_comment": "FORK: one character only (人), tone carried by font WEIGHT, silhouette fitted by variable-size glyphs, and head-shake/nod replaced by the phrase itself. Overlay on configs/vocab.json with --overlay.",
+
+  "typeset": {
+    "fit_mode": "silhouette",
+    "fit_min_cover": 0.995,
+    "one_per_size": false,
+    "max_cover": 1.0,
+    "min_gap": 0,
+    "neighbor_boost": 1.0,
+    "block_sizes": [7, 5, 3, 2],
+    "size_weights": [0.18, 0.20, 0.28, 0.34],
+
+    "luma_bands": {
+      "_comment": "every band draws 人; brightness is carried by stroke weight, not by glyph choice",
+      "edges": [0.53, 0.35, 0.26, 0.22],
+      "bands": [
+        { "words": ["人"], "prob": 1.0, "max_size": 7 },
+        { "words": ["人"], "prob": 1.0, "max_size": 7 },
+        { "words": ["人"], "prob": 1.0, "max_size": 7 },
+        { "words": ["人"], "prob": 1.0, "max_size": 7 },
+        { "words": ["人"], "prob": 1.0, "max_size": 7 }
+      ]
+    }
+  },
+
+  "card": {
+    "_comment": "weights are clipped to the ISO 9241-3 stroke-width band (1/12..1/6 of glyph height) and spaced so the measured ink coverage steps are logarithmic, per US1872943A",
+    "weights": [100, 180, 260, 420],
+    "weight_edges": [0.24, 0.38, 0.56],
+    "weight_reverse": false,
+
+    "hero_margin": 0,
+    "edge_only": true,
+    "edge_width": 2,
+    "big_word_index": 0,
+    "tracking": { "1": 0.90, "2": 0.94, "3": 1.0, "5": 1.0, "7": 1.0 }
+  }
+}

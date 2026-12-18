@@ -1,0 +1,267 @@
+{
+  "_comment": "TextVision - class vocabulary / style / art-direction config. Colors are RGB. Edit freely.",
+
+  "ramps": {
+    "ascii": " .,:;-=+*#%@",
+    "cjk": " ·一丨十又文田国墨",
+    "block": " ░▒▓█",
+    "letters": " .'ilcoeastHQNMWB8#@"
+  },
+
+  "edge_chars": ["|", "-", "/", "\\"],
+
+  "categories": {
+    "person":      { "words": ["人", "众"],             "color": [255, 96, 64] },
+    "vehicle":     { "words": ["车", "轮", "驰", "途"], "color": [255, 196, 64] },
+    "animal":      { "words": ["兽", "羽", "灵", "跃"], "color": [120, 255, 140] },
+    "street":      { "words": ["街", "灯", "标", "路"], "color": [255, 214, 130] },
+    "accessory":   { "words": ["包", "伞", "带", "囊"], "color": [170, 255, 255] },
+    "sports":      { "words": ["球", "板", "拍", "跃"], "color": [255, 240, 120] },
+    "food":        { "words": ["食", "杯", "盘", "味"], "color": [255, 150, 210] },
+    "furniture":   { "words": ["椅", "榻", "桌", "器"], "color": [200, 165, 255] },
+    "electronics": { "words": ["屏", "芯", "键", "光"], "color": [120, 215, 255] },
+    "appliance":   { "words": ["机", "箱", "炉", "冰"], "color": [165, 200, 255] },
+    "object":      { "words": ["物", "体", "件", "形"], "color": [225, 225, 225] },
+    "default":     { "words": ["物", "体"],             "color": [205, 205, 205] }
+  },
+
+  "classes": {
+    "person": "person",
+    "bicycle": "vehicle", "car": "vehicle", "motorcycle": "vehicle", "airplane": "vehicle",
+    "bus": "vehicle", "train": "vehicle", "truck": "vehicle", "boat": "vehicle",
+    "traffic light": "street", "fire hydrant": "street", "stop sign": "street",
+    "parking meter": "street", "bench": "street",
+    "bird": "animal", "cat": "animal", "dog": "animal", "horse": "animal", "sheep": "animal",
+    "cow": "animal", "elephant": "animal", "bear": "animal", "zebra": "animal", "giraffe": "animal",
+    "backpack": "accessory", "umbrella": "accessory", "handbag": "accessory",
+    "tie": "accessory", "suitcase": "accessory",
+    "frisbee": "sports", "skis": "sports", "snowboard": "sports", "sports ball": "sports",
+    "kite": "sports", "baseball bat": "sports", "baseball glove": "sports",
+    "skateboard": "sports", "surfboard": "sports", "tennis racket": "sports",
+    "bottle": "food", "wine glass": "food", "cup": "food", "fork": "food", "knife": "food",
+    "spoon": "food", "bowl": "food", "banana": "food", "apple": "food", "sandwich": "food",
+    "orange": "food", "broccoli": "food", "carrot": "food", "hot dog": "food", "pizza": "food",
+    "donut": "food", "cake": "food",
+    "chair": "furniture", "couch": "furniture", "potted plant": "furniture",
+    "bed": "furniture", "dining table": "furniture", "toilet": "furniture",
+    "tv": "electronics", "laptop": "electronics", "mouse": "electronics", "remote": "electronics",
+    "keyboard": "electronics", "cell phone": "electronics",
+    "microwave": "appliance", "oven": "appliance", "toaster": "appliance",
+    "sink": "appliance", "refrigerator": "appliance",
+    "book": "object", "clock": "object", "vase": "object", "scissors": "object",
+    "teddy bear": "object", "hair drier": "object", "toothbrush": "object"
+  },
+
+  "styles": {
+    "semantic": {
+      "background_ramp": "ascii",
+      "object_words": "category",
+      "edge_chars": true,
+      "edge_over_object": false,
+      "bg_desat": 0.72,
+      "bg_gain": 1.35,
+      "bg_vfloor": 88,
+      "bg_vrange": 76,
+      "obj_vfloor": 185,
+      "bg_glyph_darken": 0.18,
+      "glyph_levels": [
+        { "size": 0.72, "variant": "light" },
+        { "size": 0.84, "variant": "regular" },
+        { "size": 1.00, "variant": "bold" }
+      ],
+      "bg_level_span": 2,
+      "object_level": 2,
+      "outline": true,
+      "outline_mix": 0.50,
+      "colorize_objects": true
+    },
+    "unified": {
+      "background_ramp": "cjk",
+      "object_words": "category",
+      "unified_words": ["文", "字", "画", "影", "墨"],
+      "edge_chars": false,
+      "edge_over_object": false,
+      "bg_desat": 0.95,
+      "bg_gain": 1.30,
+      "bg_vfloor": 96,
+      "bg_vrange": 74,
+      "obj_vfloor": 190,
+      "bg_glyph_darken": 0.15,
+      "glyph_levels": [
+        { "size": 0.50, "variant": "light" },
+        { "size": 0.68, "variant": "regular" },
+        { "size": 0.86, "variant": "regular" },
+        { "size": 1.00, "variant": "bold" }
+      ],
+      "bg_level_span": 3,
+      "object_level": 3,
+      "outline": true,
+      "outline_mix": 0.45,
+      "colorize_objects": true,
+      "typeset": { "big_ramp": "", "max_size_bg": 1, "max_cover": 0.22 }
+    }
+  },
+
+  "art": {
+    "_comment": "art direction pass. Set enabled=false for the raw/technical look.",
+    "enabled": true,
+
+    "curve": { "lift": 2.0, "gamma": 1.22, "gain": 1.05 },
+
+    "text_color": "duotone",
+    "ink": [238, 230, 210],
+    "ink_floor": 0.16,
+    "object_keep_color": true,
+    "object_ink_boost": 1.25,
+
+    "duotone_shadow": [18, 24, 52],
+    "duotone_light": [255, 233, 196],
+    "duotone_mix": 0.58,
+
+    "vignette": 0.40,
+
+    "bloom": 0.32,
+    "bloom_threshold": 150,
+    "bloom_sigma": 2.6,
+
+    "temporal_ema": 0.55,
+    "temporal_deadband": 0.13,
+    "mask_ema": 0.55
+  },
+
+  "typeset": {
+    "_comment": "final-output layout pass: merge 2x2/3x3/4x4 cell blocks into one big glyph",
+    "enabled": true,
+    "merge_prob": 0.35,
+    "block_sizes": [7, 5, 3, 2],
+    "size_weights": [0.18, 0.20, 0.28, 0.34],
+    "one_per_size": true,
+    "fit_mode": "silhouette",
+    "fit_min_cover": 0.995,
+    "guaranteed_from": 99,
+    "guaranteed_cover": 0.0,
+    "luma_bands": {
+      "_comment": "bright -> dark. words = glyph pool for that band (equal share); prob = chance a cell in this band upgrades into a block; max_size = largest block allowed (1 = never upgrade).",
+      "edges": [0.53, 0.35, 0.26, 0.22],
+      "bands": [
+        { "words": ["人"],       "prob": 1.0,  "max_size": 7 },
+        { "words": ["人"],       "prob": 1.0,  "max_size": 7 },
+        { "words": ["人", "从"], "prob": 0.0,  "max_size": 1 },
+        { "words": ["从", "众"], "prob": 0.0,  "max_size": 1 },
+        { "words": ["𠈌", "众"], "prob": 0.0,  "max_size": 1 }
+      ]
+    },
+    "coherence_std": 0.13,
+    "object_purity": 0.85,
+    "max_cover": 0.15,
+    "min_gap": 1,
+    "max_size_bg": 1,
+    "max_size_object": 7,
+    "min_gap": 0,
+    "neighbor_boost": 3.2,
+    "big_word_index": 0,
+    "neighbor_radius": 1,
+    "seed": 20250913,
+    "level_boost": 1,
+    "prefer_object": true,
+    "big_ramp": "letters",
+    "bg_block_gain": 1.0
+  },
+
+  "rotation": {
+    "_comment": "flow field: lean each glyph toward the local contour tangent. DISABLED by default -- it reads as noise, not flow. Set enabled=true to try it.",
+    "enabled": false,
+    "buckets": 5,
+    "max_angle": 40.0,
+    "edge_min": 8.0,
+    "smooth": 3,
+    "rot_fit": false,
+    "objects": true,
+    "strength": 1.0
+  },
+
+  "card": {
+    "_comment": "white-paper mode: only detected objects get ink; no background glyphs at all",
+    "enabled": true,
+    "paper": [246, 245, 242],
+    "ink": [20, 20, 22],
+    "weight": 520,
+    "weights": [100, 180, 260, 420],
+    "weight_edges": [0.24, 0.38, 0.56],
+    "tracking": { "1": 0.90, "2": 0.94, "3": 1.0, "5": 1.0, "7": 1.0 },
+    "object_coverage": 0.30,
+    "object_exit": 0.18,
+    "mask_ema": 0.6,
+    "glyph_hysteresis": 0.22,
+    "glyph_hold": 10,
+    "edge_only": true,
+    "hero_margin": 1,
+    "edge_width": 2,
+    "big_reroll": 36,
+    "big_word_index": 0,
+    "layout_every": 20,
+    "rise": {
+      "_comment": "transition on glyph change: old rises out, new rises in. No global wave.",
+      "enabled": true,
+      "frames": 8,
+      "travel": 0.0,
+      "fade_gamma": 0.62
+    }
+  },
+
+  "motion": {
+    "_comment": "motion-responsive type: frame difference drives weight and word choice",
+    "enabled": true,
+    "gain": 7.0,
+    "ema": 0.45,
+    "threshold": 0.30,
+    "relative": 1.6,
+    "level_boost": 1,
+    "object_word_boost": 1,
+    "deadband": 0.08,
+    "spread": 2
+  },
+
+  "action": {
+    "_comment": "Each kind names a tracked axis and the phrase drawn inside that person's silhouette. Adding an action is a config edit: the tracker classifies against every entry and the renderer builds one atom set per entry.",
+    "enabled": true,
+    "window": 18,
+    "fps": 15,
+    "trigger_seconds": 1.6,
+    "hold_seconds": 1.0,
+    "release_seconds": 0.6,
+    "_calib": "thresholds measured on this pipeline (sweep: 0.028 -> 81%/78% hit, 11% false; 0.035 -> 61%/72% hit, 1% false; 0.045 -> 47%/54%, 0%): still yaw/pitch amp 0.013/0.011, horizontal 0.051/0.006 (8.5x dominance), vertical 0.023/0.039 (1.7x). Crossing count is NOT discriminative here (still clip has >=2 yaw crossings in 64% of frames), so amplitude + dominance carry the decision and crossings is only a sanity check.",
+    "min_amplitude": 0.042,
+    "off_amplitude": 0.026,
+    "min_crossings": 1,
+    "dominance": 1.4,
+    "head_frac": 0.42,
+    "roi_pad": 0.35,
+    "min_response": 0.05,
+    "amp_frac": 0.25,
+    "kinds": {
+      "shake": { "axis": "yaw",   "text": "人在摇头" },
+      "nod":   { "axis": "pitch", "text": "人在点头" }
+    }
+  },
+
+  "animation": {
+    "_comment": "event-driven only: continuous per-cell animation reads as boiling noise",
+    "crossfade": { "enabled": false, "frames": 2 }
+  },
+
+  "render": {
+    "work_width": 640,
+    "work_height": 360,
+    "base_cell_w": 8,
+    "base_cell_h": 12,
+    "scale": 2,
+    "edge_threshold": 70.0,
+    "weight": 520,
+    "weights": [100, 180, 260, 420],
+    "weight_edges": [0.24, 0.38, 0.56],
+    "tracking": { "1": 0.90, "2": 0.94, "3": 1.0, "5": 1.0, "7": 1.0 },
+    "object_coverage": 0.30,
+    "glyph_dark_threshold": 6
+  }
+}

@@ -1,0 +1,23 @@
+# TextVision -- runtime dependencies
+#
+# Target box: Intel Ultra 5 125H (14C/18T) + Arc iGPU, 16 GB RAM, no dGPU / no CUDA.
+# Measured with CPython 3.12.4 on Windows.
+
+# --- detection (pulls torch CPU + torchvision + matplotlib + opencv-python) -----
+ultralytics>=8.3.0
+
+# --- rendering / IO (already present on this machine, listed for completeness) --
+opencv-python>=4.8          # measured with 5.0.0
+numpy>=1.24                 # measured with 2.2.4
+pillow>=10.0                # measured with 11.1.0
+
+# --- optional: Arc iGPU acceleration via OpenVINO (NOT installed, not required) --
+# openvino>=2024.0
+#   then export once:  yolo export model=models/yolov8n-seg.pt format=openvino
+#   and run:           python src/main.py ... --device intel:gpu
+
+# Install on this machine (torch is the big one, ~124 MB):
+#   python -m pip install ultralytics -i https://pypi.tuna.tsinghua.edu.cn/simple
+#
+# NOTE: installing ultralytics upgraded the pre-existing CPU torch 2.12.0 -> 2.14.0.
+# It stays CPU-only (torch.cuda.is_available() == False); nothing else changed.
